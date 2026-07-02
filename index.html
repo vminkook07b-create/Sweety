@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy 18th Birthday Babe 💙</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- SLIDE 1: Hey Love -->
+    <div class="slide slide-1" id="slide1">
+        <div class="stars"></div>
+        <div class="moving-hearts-container">
+            <div class="moving-heart">💙</div>
+            <div class="moving-heart">✨</div>
+            <div class="moving-heart">💙</div>
+            <div class="moving-heart">🌸</div>
+            <div class="moving-heart">💙</div>
+        </div>
+        
+        <div class="slide-content">
+            <h1 class="gradient-text hey-love">Hey Love 💙</h1>
+            <p class="subtitle">I have something special for you...</p>
+            <button class="btn-next" onclick="goToSlide(2)">
+                <span>Click Me 💕</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- SLIDE 2: Happy 18th Birthday -->
+    <div class="slide slide-2" id="slide2">
+        <div class="floating-particles">
+            <div class="particle">💙</div>
+            <div class="particle">✨</div>
+            <div class="particle">🎉</div>
+            <div class="particle">💙</div>
+            <div class="particle">🌟</div>
+            <div class="particle">💙</div>
+            <div class="particle">💝</div>
+        </div>
+        
+        <div class="slide-content">
+            <h1 class="birthday-title">Happy 18th Birthday Babe! 🎂💙</h1>
+            <div class="confetti-container" id="confetti"></div>
+            <button class="btn-next" onclick="goToSlide(3)">
+                <span>Next 💕</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- SLIDE 3: 18 Gifts -->
+    <div class="slide slide-3" id="slide3">
+        <div class="floating-particles-reverse">
+            <div class="particle">💙</div>
+            <div class="particle">🎁</div>
+            <div class="particle">💙</div>
+            <div class="particle">✨</div>
+            <div class="particle">💙</div>
+        </div>
+        
+        <div class="slide-content">
+            <h2 class="gifts-title">18 Special Gifts For You 🎁</h2>
+            <div class="gifts-grid" id="giftsGrid"></div>
+            <button class="btn-next" onclick="goToSlide(4)">
+                <span>Next 💕</span>
+            </button>
+        </div>
+
+        <!-- Gift Modal -->
+        <div class="modal" id="giftModal">
+            <div class="modal-content">
+                <span class="close" onclick="closeModal()">&times;</span>
+                <h2 id="giftTitle"></h2>
+                <textarea id="giftMessage" placeholder="Write a special message inside..."></textarea>
+                <button class="save-btn" onclick="saveGiftMessage()">Save Message 💝</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- SLIDE 4: Flowers & Beautiful Message -->
+    <div class="slide slide-4" id="slide4">
+        <div class="flowers-background"></div>
+        <div class="floating-particles">
+            <div class="particle">🌸</div>
+            <div class="particle">💙</div>
+            <div class="particle">🌺</div>
+            <div class="particle">💙</div>
+            <div class="particle">🌹</div>
+            <div class="particle">💙</div>
+            <div class="particle">🌼</div>
+            <div class="particle">💙</div>
+        </div>
+        
+        <div class="slide-content">
+            <div class="flower-message">
+                <div class="flowers-top">🌸 🌺 🌹 🌼 🌷 💐 🌸 🌺 🌹 🌼</div>
+                <h2 class="beautiful-text">You're as beautiful as these flowers 🌸💙</h2>
+                <p class="flower-quote">Inside and out, you shine brighter than any bloom</p>
+                <div class="flowers-bottom">🌼 🌷 💐 🌸 🌺 🌹 🌼 🌷 💐 🌸</div>
+            </div>
+            <button class="btn-next" onclick="goToSlide(5)">
+                <span>Next 💕</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- SLIDE 5: Love Messages Carousel -->
+    <div class="slide slide-5" id="slide5">
+        <div class="floating-particles-reverse">
+            <div class="particle">💙</div>
+            <div class="particle">💕</div>
+            <div class="particle">💙</div>
+            <div class="particle">💖</div>
+            <div class="particle">💙</div>
+            <div class="particle">💗</div>
+            <div class="particle">💙</div>
+        </div>
+        
+        <div class="slide-content">
+            <h2 class="love-title">I have 100 reasons to love you 💙</h2>
+            <div class="message-display" id="messageDisplay"></div>
+            <div class="message-counter">
+                <span id="currentMessage">1</span> / <span id="totalMessages">100</span>
+            </div>
+            <div class="message-controls">
+                <button class="btn-control" onclick="previousMessage()">← Previous</button>
+                <button class="btn-control" onclick="nextMessage()">Next →</button>
+            </div>
+            <button class="btn-next" onclick="goToSlide(6)">
+                <span>Next 💕</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- SLIDE 6: Final Message -->
+    <div class="slide slide-6" id="slide6">
+        <div class="final-particles">
+            <div class="particle">💙</div>
+            <div class="particle">✨</div>
+            <div class="particle">💕</div>
+            <div class="particle">💙</div>
+            <div class="particle">🎉</div>
+            <div class="particle">💙</div>
+            <div class="particle">💖</div>
+            <div class="particle">💙</div>
+            <div class="particle">🌟</div>
+            <div class="particle">💙</div>
+        </div>
+        
+        <div class="slide-content final-content">
+            <div class="final-message-box">
+                <h1 class="final-title">You're the most amazing person 💙</h1>
+                <p class="final-subtitle">Happy Birthday</p>
+                <p class="final-love">I love you so much 💕✨</p>
+            </div>
+            <button class="btn-restart" onclick="goToSlide(1)">Start Again 💙</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
